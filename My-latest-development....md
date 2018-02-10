@@ -8,7 +8,11 @@ When I bought my second hand Toyota 2002 RAV4EV ([Who Killed the Electric Car](h
 
 Now, five years later after spending a year simulating various creations on Paul Fasltad's simulator, I've discovered that it may be possible to speculate a possible method whereby Tesla powered his Pierce-Arrow EV using twelve vacuum tube variable capacitors he had [invented in 1896](http://is.gd/teslacap), plus some coils and resistors, in an analog computer LMD arrangement.
 
-My simplified demonstration lacks the ability to be shut OFF or rapidly slowed down. And it requires a little patience, on the part of the operator, to wait for it to power up enough to drive a one Henry transformer (representing an AC motor) at 60 to 200 amps.
+My simplified demonstration lacks the ability to be shut OFF or rapidly slowed down. And it requires a little patience, on the part of the operator, to wait for it to power up enough to drive a one Henry transformer (representing an AC motor) at 60 to 200 amps. But with enough patience during acceleration mode, any level of power can accumulate inside the circuit.
+
+This is due to the conversion of energy from the complex (imaginary) field of numeric values stationed within counter-space: what Eric calls the flip-side of space. This counter-space is incapable of being measured by normal meters since its values are strictly derived from the complex field of numbers. So, we don't know how much energy is available there. This is how it _appears_ to create energy, and destroy energy, when in fact a conversion is taking place.
+
+Furthermore, [Eric claims](https://www.youtube.com/embed/TttHkDRuyZw?list=PLty-nUj7w26qEHkpuIUqtdMwIIovpzGhj&start=2610) that when capacitors reach saturation, they burst out of themselves the excess in a randomized assortment of spikes he calls [uni-directional DC impulses](http://www.energeticforum.com/renewable-energy/4964-what-does-term-unidirectional-dc-impulse-mean.html) of current (electricity). It is these "stinging rays" that Tesla called: radiant energy. These are longitudinal rather than transverse and are at the basis for this simulation's ability to increase the power delivered to the transformer-styled AC motor.
 
 [http://is.gd/pierce_arrow](http://is.gd/pierce_arrow)
 
