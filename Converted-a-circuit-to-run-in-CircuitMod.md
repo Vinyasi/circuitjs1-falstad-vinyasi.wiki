@@ -1,0 +1,5 @@
+Normally, I can't get some of my circuits to run in [CircuitMod](https://sourceforge.net/projects/circuitmod/) after crafting them in the [JavaScript version](http://vinyasi.info/ne) of [Paul Falstad's circuit simulator](http://falstad.com/circuit/). But today, I was lucky. I managed to alter my [Pierce-Arrow EV simulation](http://is.gd/pierce_arrow) only a little to get it to run successfully in CircuitMod. I'm really happy that I can validate to my own satisfaction that, yes, indeed, overunity is possible simulated in Java. It's so obvious due to current pouring out through the antenna while a scant quantity of voltage is being applied to the circuit from outside through this same aerial. A sort of bidirectional arrangement demonstrating that this circuit is not being fully supplied from outside itself. Only partly so.
+
+[pierce-arrow.cmf](http://is.gd/pierce_arrow_cmf)
+
+![Tesla's 1931 Pierce-Arrow Simulated in Java](https://1.bp.blogspot.com/-QyuR1zQ7zjQ/Wn95mdaEJXI/AAAAAAAAFyM/dc09kO43aVgqxpT4Ohn6uQOhTC3c4Yi0ACLcBGAs/s1600/Tesla%2527s%2B1931%2BPierce-Arrow%2BSimulated%2Bin%2BJava.jpg)
