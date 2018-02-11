@@ -16,9 +16,9 @@ And it will run at the following link if you have Java installed in your browser
 
 [http://www.falstad.com/circuit-java/](http://www.falstad.com/circuit-java/)
 
-And is-this-realistic.txt is [a similar idea](http://tinyurl.com/is-this-realistic) that works in a similar manner to the above files.
+And [is-this-realistic.txt](http://tinyurl.com/is-this-realistic) is a similar idea that works in a similar manner to the above files.
 
-As a side note, adding a small resistor near the antenna, in [pierce-arrow-kaboom.txt]9http://is.gd/pierce_arrow_kaboom), alters whatever suppression is going on to backfire and blow up when the switch is closed!
+As a side note, adding a small resistor near the antenna, in [pierce-arrow-kaboom.txt](http://is.gd/pierce_arrow_kaboom), alters whatever suppression is going on to backfire and blow up when the switch is closed!
 
 All of this shows me that our theory of electronics is correct. Yet, we don't take full advantage of it or else why on Earth would our so-called physics deny this?
 
