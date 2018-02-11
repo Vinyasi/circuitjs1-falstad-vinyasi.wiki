@@ -3,11 +3,8 @@
 ***
 
 Considered separately...
-
 [pierce-arrow.txt](http://is.gd/pierce_arrow) will run at these locations...
-
 [http://vinyasi.info/ne](http://vinyasi.info/ne)
-
 [http://falstad.com/circuit/](http://falstad.com/circuit/)
 
 [http://lushprojects.com/circuitjs/circuitjs.html](http://lushprojects.com/circuitjs/circuitjs.html)
