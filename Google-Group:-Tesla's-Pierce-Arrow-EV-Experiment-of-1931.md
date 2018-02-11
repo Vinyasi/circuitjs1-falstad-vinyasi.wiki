@@ -34,4 +34,5 @@ Using this system of energy management will always result in a multiplication of
 The reason why each mathematical process treats inputs as unique is due to another phenomenon which has been taking place simultaneous with the above but which I have failed to mention: the creation of more variety of waveforms. These waveforms might be of a unique frequency, or geometry, or phase relation, or any other quality imaginable, or any combination. This gives a unique identity to each wave making it possible to clone waves and at the same time increase the overall power of the circuit by this simple Thevenin equivalence of Tesla's Magnifying Transmitter described by Eric Dollard as his "analog computer" of a transmission network in which the capacitors are all in series and the inductors are all in parallel to the transmission line's pair of wires.
 
 Reposted from...
+
 [https://groups.google.com/forum/#!forum/teslas-pierce-arrow-ev-experiment-of-1931](https://groups.google.com/forum/#!forum/teslas-pierce-arrow-ev-experiment-of-1931)
