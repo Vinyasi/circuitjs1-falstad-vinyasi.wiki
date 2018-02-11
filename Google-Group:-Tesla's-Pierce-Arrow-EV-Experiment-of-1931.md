@@ -4,12 +4,15 @@
 
 Considered separately...
 [pierce-arrow.txt](http://is.gd/pierce_arrow) will run at these locations...
+
 [http://vinyasi.info/ne](http://vinyasi.info/ne)
+
 [http://falstad.com/circuit/](http://falstad.com/circuit/)
 
 [http://lushprojects.com/circuitjs/circuitjs.html](http://lushprojects.com/circuitjs/circuitjs.html)
 
 And it will run at the following link if you have Java installed in your browser and import the file's contents...
+
 [http://www.falstad.com/circuit-java/](http://www.falstad.com/circuit-java/)
 
 And is-this-realistic.txt is [a similar idea](http://tinyurl.com/is-this-realistic) that works in a similar manner to the above files.
@@ -21,6 +24,7 @@ All of this shows me that our theory of electronics is correct. Yet, we don't ta
 It might be better to rename our study of physics to its new name, called: the study of public policy?
 
 My analysis is this...
+
 Maybe the reason why [Eric Dollard says](http://is.gd/teslaimpulse) that a bunch of capacitors and coils of wire are analogous to Tesla's use of his [Magnifying Transmitter](https://sincedutch.files.wordpress.com/2011/10/14163329-tesla-wardenclyffe-magnifying-transmitter-mechanical-oscillator-sympathetic-resonance.pdf) as a wireless transmitter is because capacitors are the electrical equivalent to the mathematical square root while coils are the electrical equivalence of the mathematical exponentiation? Thus, if energy in a circuit, or subcircuit, has no where to go but around and around and around in a bound circle (without ground), then why shouldn't we get infinite power gain over a period of time? In other words, escalation towards infinity either very fast or very slow? This escalation at any speed would be due to an initial energy value being inserted into the circuit equivalent to making an unknown variable equal to some finite value - let's presume some number other than one having a sign value of positive: 1.6. Then we take its square root which will result in two answers: positive and negative 1.264911064067352. Now, we have two entities not just two possible answers taken one at a time, but both taken at the same time since both are true and we're dealing here with the simulation of a real world situation: massaging energy inside of a circuit.
 
 So far, we've initiated a circuit by injecting some energy possibly a little voltage from the positive pole of a battery giving the circuit +1.6 volts. Then, we passed this energy through a capacitor which resulted in its dual square roots each of which were squared by passing these numeric values through an iron cored winding. But we make both the capacitor and the iron cored winding of a low value of capacitance and inductance to insure that they immediately reach saturation and kick out the excess which they can't absorb. This results in the reprocessing of some of whatever they receive through an endless cycle of repetition.
