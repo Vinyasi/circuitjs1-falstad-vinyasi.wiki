@@ -1,6 +1,7 @@
 [pierce-arrow.cmf](http://is.gd/pierce_arrow_cmf) will run in [CircuitMod](https://sourceforge.net/projects/circuitmod/).
 
---------------------------------------------------------
+***
+
 Considered separately...
 
 [pierce-arrow.txt](http://is.gd/pierce_arrow) will run at these locations...
