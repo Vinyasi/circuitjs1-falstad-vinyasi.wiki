@@ -16,7 +16,7 @@ And it will run at the following link if you have Java installed in your browser
 
 [http://www.falstad.com/circuit-java/](http://www.falstad.com/circuit-java/)
 
-And [is-this-realistic.txt](http://tinyurl.com/is-this-realistic) is a similar idea that works in a similar manner to the above files.
+And [is-this-realistic.txt](http://tinyurl.com/is-this-realistic) is an idea that works in a similar manner to the above files.
 
 As a side note, adding a small resistor near the antenna, in [pierce-arrow-kaboom.txt](http://is.gd/pierce_arrow_kaboom), alters whatever suppression is going on to backfire and blow up when the switch is closed!
 
