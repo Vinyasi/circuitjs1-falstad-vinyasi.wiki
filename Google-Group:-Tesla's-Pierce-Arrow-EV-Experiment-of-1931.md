@@ -3,6 +3,7 @@
 ***
 
 Considered separately...
+
 [pierce-arrow.txt](http://is.gd/pierce_arrow) will run at these locations...
 
 [http://vinyasi.info/ne](http://vinyasi.info/ne)
