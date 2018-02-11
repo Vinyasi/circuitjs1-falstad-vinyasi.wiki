@@ -19,6 +19,7 @@ And it will run at the following link if you have Java installed in your browser
 And [is-this-realistic.txt](http://tinyurl.com/is-this-realistic) is an idea that works in a similar manner to the above files.
 
 As a side note, adding a small resistor near the antenna, in [pierce-arrow-kaboom.txt](http://is.gd/pierce_arrow_kaboom), inverts resistance ([negative resistance](http://is.gd/posrecres)) and blows up when the switch is closed!
+![Rapid explosion of output.](https://github.com/Vinyasi/circuitjs1-falstad-vinyasi/wiki/Google-Group:-Tesla's-Pierce-Arrow-EV-Experiment-of-1931)
 
 All of this shows me that our theory of electronics is correct. Yet, we don't take full advantage of it or else why on Earth would our so-called physics deny this?
 
