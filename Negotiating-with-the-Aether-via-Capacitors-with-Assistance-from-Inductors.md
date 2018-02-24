@@ -3,5 +3,7 @@ As I understand what [Eric Dollard has described](http://is.gd/teslaimpulse), ca
 This simple recipe hails from the experience of Eric Dollard analyzing transmission networks and coming up with an analog computer of them which can also be used to measure Tesla's Magnifying Transmitter [without getting in the way](https://is.gd/uwahav) of its performance.
 
 [http://is.gd/radiant_energy](http://is.gd/radiant_energy)
+
 [http://is.gd/3phasemotor](http://is.gd/3phasemotor) - Not a true AC motor, but at attempt to use an off the shelf AC motor for a DC situation?
+
 [http://is.gd/loadedradiant](http://is.gd/loadedradiant)
