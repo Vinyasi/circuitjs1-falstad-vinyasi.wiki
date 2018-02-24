@@ -12,6 +12,6 @@ JavaScript simulations to run in Paul Falstad's electronic simulator...
 
 Analogous Java circuit simulations to run in [CircuitMod](https://sourceforge.net/projects/circuitmod/)...
 
-[http://is.gd/3phasemotorcmf](http://is.gd/3phasemotorcmf) - Not a true AC motor, but at attempt to use an off the shelf AC motor for a DC situation?
+[http://is.gd/3phasemotorcmf](http://is.gd/3phasemotorcmf)
 
 [http://is.gd/loadedradiantcmf](http://is.gd/loadedradiantcmf)
