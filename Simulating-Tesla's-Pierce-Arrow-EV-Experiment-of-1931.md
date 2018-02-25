@@ -16,4 +16,6 @@ Furthermore, [Eric claims](https://www.youtube.com/embed/TttHkDRuyZw?list=PLty-n
 
 [http://is.gd/pierce_arrow](http://is.gd/pierce_arrow)
 
+[http://is.gd/rapidpa](http://is.gd/rapidpa) - Is an enhancement using Eric's LMD analog computer from pg. 110 of his [Pt.3 – Algebra – Eric Dollard SFTS Powerpoint](http://is.gd/refinedlmd).
+
 ![Simulation of Tesla's Pierce-Arrow EV Experiment of 1931 in Buffalo, New York.](https://1.bp.blogspot.com/-UH24X7X_UR8/Wn8Iyy8M4AI/AAAAAAAAFxw/L-r5fdbBTjg4xrb8_bzEVNwT458FbODzgCLcBGAs/s1600/Pierce-Arrow.jpg)
