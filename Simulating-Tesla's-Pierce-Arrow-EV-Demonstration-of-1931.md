@@ -6,7 +6,7 @@ One of these types is in Longitudinal Magneto-Dielectric mode, or LMD for short.
 
 When I bought my second hand Toyota 2002 RAV4EV ([Who Killed the Electric Car](http://is.gd/whokilledev)), I had the distinct impression that somehow or another I would discover how Eric's LMD analog computer can be used to power an EV and enhance its mileage.
 
-Now, five years later after spending a year simulating various creations on Paul Fasltad's simulator, I've discovered that it may be possible to speculate a possible method whereby Tesla powered his Pierce-Arrow EV using twelve vacuum tube variable capacitors he had [invented in 1896](http://is.gd/teslacap), plus some coils and resistors, in an analog computer LMD arrangement.
+Now, five years later after spending a year simulating various creations on Paul Falstad's simulator, I've discovered that it may be possible to speculate a possible method whereby Tesla powered his Pierce-Arrow EV using twelve vacuum tube variable capacitors he had [invented in 1896](http://is.gd/teslacap), plus some coils and resistors, in an analog computer LMD arrangement.
 
 My simplified demonstration lacks the ability to be shut OFF or rapidly slowed down. And it requires a little patience, on the part of the operator, to wait for it to power up enough to drive a one Henry transformer (representing an AC motor) at 60 to 200 amps. But with enough patience during acceleration mode, any level of power can accumulate inside the circuit.
 
