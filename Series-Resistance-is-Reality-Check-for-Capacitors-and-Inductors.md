@@ -4,7 +4,9 @@ I am no longer updating **pc-sim-falstad-vinyasi.zip** nor **circuitjs1-falstad-
 [http://is.gd/stepsim](http://is.gd/stepsim)
 
 This Wikipedia article is what I used as my model, plus my experience with Paul's simulator over the past year...
+
 [https://en.wikipedia.org/wiki/Equivalent_series_resistance#Component_models](https://en.wikipedia.org/wiki/Equivalent_series_resistance#Component_models)
 
 Here is a list of circuits drafted under the influence of the original software code yet retain some overunity under the influence of series resistance...
+
 [http://vinyasi.info/circuitjs1/graphs/overunity-breakthrough.txt_.html](http://vinyasi.info/circuitjs1/graphs/overunity-breakthrough.txt_.html)
