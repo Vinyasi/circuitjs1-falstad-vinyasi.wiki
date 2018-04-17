@@ -2,7 +2,7 @@ I am no longer updating [**pc-sim-falstad-vinyasi.zip**](https://github.com/Viny
 
 [http://is.gd/realsim](http://is.gd/realsim)
 
-Same as REALSIM, but stops running after each time frame and must be manually restarted to allow for witnessing development of a surging circuit...
+STEPSIM is the same as REALSIM, but stops running after each time frame and must be manually restarted to allow for witnessing development of a surging circuit...
 
 [http://is.gd/stepsim](http://is.gd/stepsim)
 
