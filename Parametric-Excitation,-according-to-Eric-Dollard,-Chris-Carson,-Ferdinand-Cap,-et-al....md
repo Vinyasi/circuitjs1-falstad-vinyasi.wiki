@@ -1,4 +1,12 @@
-[http://is.gd/explainpe](http://is.gd/explainpe) -- parametric excitation, wherein either capacitance or inductance is varied up and down to synthesize or decompose electricity. fascinating...
+[http://is.gd/explainpe](http://is.gd/explainpe) -- parametric excitation, wherein either capacitance or inductance is varied up and down to synthesize or decompose electricity from or back into its constituent ingredients of time, magnetism and dielectricity (electrostatics). fascinating...
+
+when capacitance is reduced, voltage is increased at the cost of amperage
+
+when capacitance is increased, amperage is increased at the cost of voltage
+
+wattage is more likely increased, overall, if the sweep downwards and upwards is large: at least by a factor of 1k?
+
+wattage is more likely decreased, overall, if the sweep downwards and upwards is trivial: by a mere increment of 1 unit?
 
 [http://is.gd/parametricbuzz](http://is.gd/parametricbuzz)
 
@@ -19,6 +27,10 @@ Synthesize Electricity in a Power Supply by Reusing its Voltage and Amplifying i
 [https://youtu.be/0wPtq4nMeQ0](https://youtu.be/0wPtq4nMeQ0)
 
 [https://youtu.be/dwjOmwOfhuk](https://youtu.be/dwjOmwOfhuk)
+
+Electrical Paradigm - Parametric Excitations of a Capacitor Synthesizes Electricity
+
+[https://www.youtube.com/watch?v=t25inqKzLaU](https://www.youtube.com/watch?v=t25inqKzLaU)
 
 ===================================
 
