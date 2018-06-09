@@ -4,9 +4,9 @@ when capacitance is reduced, voltage is increased at the cost of amperage
 
 when capacitance is increased, amperage is increased at the cost of voltage
 
-wattage is more likely increased, overall, if the sweep downwards and upwards is large: at least by a factor of 1k?
+wattage is more likely increased, overall, if the sweep downwards and upwards is large: at least by a factor of 1k units of Farads?
 
-wattage is more likely decreased, overall, if the sweep downwards and upwards is trivial: by a mere increment of 1 unit?
+wattage is more likely decreased, overall, if the sweep downwards and upwards is trivial: by a mere increment of 1 unit of Farad?
 
 [http://is.gd/parametricbuzz](http://is.gd/parametricbuzz)
 
