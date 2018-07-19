@@ -17,16 +17,21 @@ If the circuit received enough of an initial charge from outside itself, all of 
 Quotes from Eric Dollard...
 
 Refined & Enhanced, LMD Analog Computer Module...
+
 [https://youtu.be/cCJcU7INwnU?t=3h5m15s](https://youtu.be/cCJcU7INwnU?t=3h5m15s)
 
 Parametric Time Shifts of Inductance and Capacitance results in the Synthesis from, or Decomposition back into, the Constituent Ingredients of Electricity ...
+
 [https://youtu.be/cCJcU7INwnU?t=1h51m57s](https://youtu.be/cCJcU7INwnU?t=1h51m57s)
 
 50 times faster than the speed of light: primary cosmic solar rays...
+
 [https://youtu.be/cCJcU7INwnU?t=47m49s](https://youtu.be/cCJcU7INwnU?t=47m49s)
 
 Source of Gravity...
+
 [https://youtu.be/cCJcU7INwnU?t=48m43s](https://youtu.be/cCJcU7INwnU?t=48m43s)
 
 The Law of Conservation of Energy breaks down...
+
 https://youtu.be/cCJcU7INwnU?t=28m41s
