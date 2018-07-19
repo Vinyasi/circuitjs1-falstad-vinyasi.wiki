@@ -36,4 +36,6 @@ Source of Gravity...
 
 The Law of Conservation of Energy breaks down...
 
-https://youtu.be/cCJcU7INwnU?t=28m41s
+[https://youtu.be/cCJcU7INwnU?t=28m41s](https://youtu.be/cCJcU7INwnU?t=28m41s)
+
+[http://ericpdollard.com/](http://ericpdollard.com/)
