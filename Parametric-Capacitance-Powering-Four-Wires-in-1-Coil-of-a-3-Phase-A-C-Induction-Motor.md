@@ -20,6 +20,8 @@ Refined & Enhanced, LMD Analog Computer Module...
 
 [https://youtu.be/cCJcU7INwnU?t=3h5m15s](https://youtu.be/cCJcU7INwnU?t=3h5m15s)
 
+[http://is.gd/refinedlmd](http://is.gd/refinedlmd)
+
 Parametric Time Shifts of Inductance and Capacitance results in the Synthesis from, or Decomposition back into, the Constituent Ingredients of Electricity ...
 
 [https://youtu.be/cCJcU7INwnU?t=1h51m57s](https://youtu.be/cCJcU7INwnU?t=1h51m57s)
