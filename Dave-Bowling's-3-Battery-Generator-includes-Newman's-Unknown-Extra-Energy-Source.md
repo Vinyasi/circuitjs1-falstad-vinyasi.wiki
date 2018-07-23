@@ -16,4 +16,6 @@ What helped me understand [Dave Bowling's Three Battery Generator](http://is.gd/
 
 [More information about this simulation.](http://vinyasi.info/circuitjs1/graphs/magneto-charger.txt_.html)
 
+Short animation ...
+
 [https://vimeo.com/vinyasi/magnetocharger](https://vimeo.com/vinyasi/magnetocharger)
