@@ -10,10 +10,10 @@ Well....
 
 What helped me understand [Dave Bowling's Three Battery Generator](http://is.gd/battgen) was the key advice from him and others replicating his work, to: "hand turn the axle of the D/C brush motor after five minutes of waiting for it to self-start if it should fail to". This is exactly like the Newman motor. Thus, I began to attempt a set of simulations. Here is one of them ...
 
-[Charging a Dead Battery](http://vinyasi.info/realsim?startCircuit=charging-dead-battery.txt)
+[Magneto Charger](http://vinyasi.info/realsim?startCircuit=magneto-charger.txt)
 
-![Charging a Dead Battery](http://vinyasi.info/circuitjs1/graphs/charging%20a%20dead%20battery,%20half%20size.jpg)
+![Magneto Charger](http://vinyasi.info/circuitjs1/graphs/magneto%20charger,%20half%20size.jpg)
 
 Five more simulations are described here ...
 
-[Miscellaneous information about these simulations.](http://vinyasi.info/circuitjs1/graphs/charging-dead-battery.txt_.html)
+[More information about this simulation.](http://vinyasi.info/circuitjs1/graphs/magneto-charger.txt_.html)
