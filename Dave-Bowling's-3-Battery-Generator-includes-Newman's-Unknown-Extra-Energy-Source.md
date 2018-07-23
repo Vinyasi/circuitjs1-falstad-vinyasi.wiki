@@ -16,4 +16,4 @@ What helped me understand [Dave Bowling's Three Battery Generator](http://is.gd/
 
 Five more simulations are described here ...
 
-[Miscellaneous information about these simulations.](http://vinyasi.info/circuitjs1/graphs/conditioning-dead-battery.txt_.html)
+[Miscellaneous information about these simulations.](http://vinyasi.info/circuitjs1/graphs/charging-dead-battery.txt_.html)
