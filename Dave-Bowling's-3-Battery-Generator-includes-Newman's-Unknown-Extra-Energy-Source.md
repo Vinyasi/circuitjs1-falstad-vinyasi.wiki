@@ -14,7 +14,13 @@ What helped me understand [Dave Bowling's Three Battery Generator](http://is.gd/
 
 ![Magneto Charger](http://vinyasi.info/circuitjs1/graphs/magneto%20charger,%20half%20size.jpg)
 
-[More information about this simulation.](http://vinyasi.info/circuitjs1/graphs/magneto-charger.txt_.html)
+It's possible to simulate increased current drawn from a source (the sparking brushes in these examples) whenever the load increases (represented by adding more batteries that need charging) along with decreased current at the initial source (the rotating magnetic field of the magneto rotor represented by the A/C voltage source in these simulations) ....
+
+[Massive Charge](http://vinyasi.info/realsim?startCircuit=massive-charge.txt)
+
+![Massive Charge](http://vinyasi.info/circuitjs1/graphs/massive%20charge,%20half%20size.jpg)
+
+[More information about these simulations.](http://vinyasi.info/circuitjs1/graphs/magneto-charger.txt_.html)
 
 Short animation ...
 
