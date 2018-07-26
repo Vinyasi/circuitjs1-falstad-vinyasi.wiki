@@ -20,6 +20,14 @@ It's possible to simulate increased current drawn from a source (the sparking br
 
 ![Massive Charge](http://vinyasi.info/circuitjs1/graphs/massive%20charge,%20half%20size.jpg)
 
+The most interesting part is that it matters what the wiring position of the brushes are in relation to the commutator. If they're on the side of the commutator facing the rotor coils, then OverUnity will result. But if the brushes are sparking on the side of the commutator opposite the rotor coils facing the circuit surrounding the D/C motor / alternator, then smooth half sinewaves (similar to a crystal radio audio output) will result and no OverUnity...
+
+![Air Waves vs Audio Radio Waves](http://vinyasi.info/circuitjs1/graphs/sinewaves%20vs%20half%20sinewaves.jpg)
+
+[D/C Rotary Charger](http://is.gd/dcrotarycharger)
+
+![D/C Rotary Charger](http://vinyasi.info/circuitjs1/vinyasi-cts/dc%20rotary%20charger.jpg)
+
 [More information about these simulations.](http://vinyasi.info/circuitjs1/graphs/magneto-charger.txt_.html)
 
 Short animation ...
