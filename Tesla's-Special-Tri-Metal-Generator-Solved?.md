@@ -4,7 +4,7 @@ Despite a rumor that this invention is a myth of someone's imagination, I have r
 
 But upon further review, it dawned on me that only two labels were missing from this simulation which tag the 'M' and 'H' coils...
 
-![animated GIF of piston motion](http://www.energeticforum.com/attachments/renewable-energy/21348d1539452795-teslas-special-tri-metal-generator-piston-motion_v5-gif)
+![animated GIF of piston motion](https://ia800104.us.archive.org/14/items/TheInventionsResearchesAndWritingsOfNikolaTeslaPages314to321/PistonMotionV2.gif)
 
 Tagging them makes it possible to fill in some of the remaining relationships which are not meant to be taken too literally...
 
