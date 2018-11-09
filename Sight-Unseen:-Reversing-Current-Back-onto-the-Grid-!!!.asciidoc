@@ -1,14 +1,14 @@
 What if it were possible to return current to the utility grid based on a transmission line, network analog very similar (and inspired by) Eric Dollard's analog computer in LMD mode (longitudinal magneto-dielectric) using various diagrams depicted in L.V. Bewley's book and paper on Traveling Waves on Transmission Systems which Eric cites as his original, extra-curricular inspiration back in his high school days?
 
-[https://is.gd/sightunseen](https://is.gd/sightunseen)
+https://is.gd/sightunseen
 
-[https://vimeo.com/vinyasi/sightunseen](https://vimeo.com/vinyasi/sightunseen)
+https://vimeo.com/vinyasi/sightunseen
 
-[http://vinyasi.info/circuitjs1/!_zipped-files/PRIVSIM4no.zip](http://vinyasi.info/circuitjs1/!_zipped-files/PRIVSIM4no.zip)
+http://vinyasi.info/circuitjs1/!_zipped-files/PRIVSIM4no.zip
 
-[https://drive.google.com/open?id=1t-tIxWyHt-XczBySRn4yLpl1u74FDPU5](https://drive.google.com/open?id=1t-tIxWyHt-XczBySRn4yLpl1u74FDPU5)
-[https://is.gd/bewleyltspice](https://is.gd/bewleyltspice)
+https://drive.google.com/open?id=1t-tIxWyHt-XczBySRn4yLpl1u74FDPU5
+https://is.gd/bewleyltspice
 
-[http://vinyasi.info/circuitjs1/!_zipped-files/bewley-ac_LTSpice.zip](http://vinyasi.info/circuitjs1/!_zipped-files/bewley-ac_LTSpice.zip)
+http://vinyasi.info/circuitjs1/!_zipped-files/bewley-ac_LTSpice.zip
 
 Doesn't matter if this is simulated in Paul Falstad's electronic simulator or in LTSpice. Also does not matter what size coils are on its two transformers. It may not matter what size the capacitors are up to a limit? And the current waveforms are in sync with the voltage which is unusual for my simulations. Usually they're out of sync. And there does not appear to be any limit to how much current can be put back onto the grid per half cycle. Each one Ohm resistor -- in parallel with the others -- adds 240 amps to what is sent back to the grid. This looks too easy!
