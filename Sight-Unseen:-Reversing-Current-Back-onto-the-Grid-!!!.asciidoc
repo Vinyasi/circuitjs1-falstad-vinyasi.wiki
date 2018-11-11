@@ -1,15 +1,29 @@
-What if it were possible to return current to the utility grid based on a transmission line, network analog very similar (and inspired by) Eric Dollard's analog computer in LMD mode (longitudinal magneto-dielectric) using various diagrams depicted in L.V. Bewley's book and paper on Traveling Waves on Transmission Systems which Eric cites as his original, extra-curricular inspiration back in his high school days?
+I made an error of judgement assuming I could reverse the direction of a killowatt hour meter to spin it backwards and send current back onto the grid using a diode in such a way that it overrode the Bewley archetype attached to it.
 
-https://is.gd/sightunseen
+I had to simulate this error in Paul Falstad's electronic simulator, as well as in both LTSpice and Micro Cap, to see my blind spot.
+
+Then, I posed the thought to myself: what would Eric do? He claimed that mere caps and coils is enough to replicate his prior experiment in Richmond, California, in which he used a synchronous generator to send current back onto the grid. So, how can I do this using Bewley's inspired diagrams from his book and paper on Transmission Waves?
+
+It came to me that I had to return to my very first Bewley circuit...
+
+http://is.gd/bewley
+
+...and duplicate its basic idea in which the output is an oscillating circuit when operating in drainage mode. So, I managed to fashion an LRC circuit (something I've never done before now) tuned to emulate the 60Hz sinewave of our A/C mains using the rightmost capacitor and adding a pair of coils and choosing one resistance to augment it to fine tune this LRC. It worked! Once I got a semblance of a sinewave of the same frequency as what is coming out of the grid, this artificial creation wants to lock into synchronous phase with this A/C wave whenever it is momentarily disturbed out of phase alignment with the grid's wave. Far out!!!
+
+But I wasn't successful at this endeavor right away. Hence, my first Vimeo video...
 
 https://vimeo.com/vinyasi/sightunseen
 
-http://vinyasi.info/circuitjs1/!_zipped-files/PRIVSIM4no.zip
+...(updated with a one hour version to replace the prior three minute version) exhibits a huge buildup of voltage which was merely leaking out, rather than allowed to drain itself of, current. Hence, its waveform is messy.
 
-https://drive.google.com/open?id=1t-tIxWyHt-XczBySRn4yLpl1u74FDPU5
+But my second Vimeo video...
 
-Google drive shortcut -- https://is.gd/bewleyltspice
+https://vimeo.com/vinyasi/sightunseen2
 
-http://vinyasi.info/circuitjs1/!_zipped-files/bewley-ac_LTSpice.zip
+...shows the revised circuit with the LRC in place and a crude attempt on the far left of maintaining a surge level without too much loss or gain in 'maintain' mode. It is a free energy device in as much as any quantity of current can be returned to the grid using a reasonable buildup of voltage in the Bewley archetype. In my 'precharged' example,...
 
-Doesn't matter if this is simulated in Paul Falstad's electronic simulator or in LTSpice. Also does not matter what size coils are on its two transformers. It may not matter what size the capacitors are up to a limit? And the current waveforms are in sync with the voltage which is unusual for my simulations. Usually they're out of sync. And there does not appear to be any limit to how much current can be put back onto the grid per half cycle. Each one Ohm resistor -- in parallel with the others -- adds 240 amps to what is sent back to the grid. This looks too easy!
+http://is.gd/sightunseen
+
+...almost fifteen amps RMS is being sent back to the grid using the 240 volt connections at our 'mains'.
+
+The spikes rising upwards off of this artificially induced LRC sinewave towards the oscilloscope's baseline is probably due to arcing during switching shorting out voltage buildup. At least that's my guess. I don't really know why.
