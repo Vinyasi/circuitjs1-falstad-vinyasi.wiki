@@ -2,19 +2,19 @@ https://www.facebook.com/gene.lmaoreaux[Gene] poses an excellent insight which b
 
 The engineers of Micro Cap simulator may have decided that it is not safe to allow an infinite summation of series capacitance by suppressing the following iteration from continuing, recklessly, without limit .... ?
 
-Ctotal = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4 + … ∞
+C{total} = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4 + … ∞
 
 For an indefinitely lengthy calculation of the above summation may lead the simulator to the further conclusion that an infinite electrostatic saturation will occur – over time – to neighboring components, such as: transformer coils of 99% coupling coefficience? Which would lead the simulator down the Rabbit Hole of suggesting to us an infinite reduction of resistance to these neighboring components? Allowing for an equivalent presumption of super-conduction at room temperature? And all due to the engineers of LTSpice and Paul Falstad's electronic simulators “failing to pull the plug?”
 
-The above summation implies an ever-diminishing Ctotal shrinking from an attempt made by the simulator to manifest a capacitant ring whose summation of series capacitance is without limit …
+The above summation implies an ever-diminishing C{total} shrinking from an attempt made by the simulator to manifest a capacitant ring whose summation of series capacitance is without limit …
 
 image::https://ia601503.us.archive.org/4/items/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetype.jpg[Bewley's Archetype]
 
 Rather than limit this calculation to a simple summation of four inverse capacitances …
 
-Ctotal = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4
+C{total} = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4
 
-… of definitive Ctotal value per unit time?
+… of definitive C{total} value per unit time?
 
 Is this a simulator error of judgement or an error of our theory or both or not an error at all?    
 How does harmonics figure into this?
