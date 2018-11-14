@@ -1,0 +1,37 @@
+Gene poses an excellent insight which begs a thoughtful response. Yes, I don't build anything until I'm certain I already know what I'm getting myself into. Surges of electricity kill. I've been electrocuted before and don't want to do it again. No, I don't know everything, but am willing to question the established line of reasoning regarding energy: Is it infinite or is it finite per unit time?
+
+The engineers of Micro Cap simulator may have decided that it is not safe to allow an infinite summation of series capacitance by suppressing the following iteration from continuing, recklessly, without limit .... ?
+
+Ctotal = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4 + … ∞
+
+For an indefinitely lengthy calculation of the above summation may lead the simulator to the further conclusion that an infinite electrostatic saturation will occur – over time – to neighboring components, such as: transformer coils of 99% coupling coefficience? Which would lead the simulator down the Rabbit Hole of suggesting to us an infinite reduction of resistance to these neighboring components? Allowing for an equivalent presumption of super-conduction at room temperature? And all due to the engineers of LTSpice and Paul Falstad's electronic simulators “failing to pull the plug?”
+
+The above summation implies an ever-diminishing Ctotal shrinking from an attempt made by the simulator to manifest a capacitant ring whose summation of series capacitance is without limit …
+
+
+Rather than limit this calculation to a simple summation of four inverse capacitances …
+
+Ctotal = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4
+
+… of definitive Ctotal value per unit time?
+
+Is this a simulator error of judgement or an error of our theory or both or not an error at all?    
+How does harmonics figure into this?
+
+Each order of harmonics reduces the resistance of nearby wire as it summates within a ring of capacitance. Each order of harmonics exceeds its prior scope of how many capacitors, in a finite ring, does each harmonic span across? As the harmonic order extends its reach across greater and greater distances per growth of resonance, more and more capacitors are subsumed since a capacitor ring has an infinite potential for resonance. Although energy is finite at each moment in time, and finite within each capacitor in time, energy over time is another matter since the resistance of nearby transformer coils keeps decreasing and resonance of a capacitor ring keeps increasing as ever increasing orders of harmonics extend their reach across a finite, reusable number of ring segments. {Each capacitor, in a ring, is one segment of that ring.}
+
+Harmonics imposes resonance upon an ever increasing number of finitely available capacitor elements (within a ring) by over-extending its reach beyond that of the fixed number of capacitors available through the artistry of repetitive reuse per harmonic cycle.
+
+In other words, there are several factors at work -here- contributing to the outcome, all due to a ring arrangement of capacitors appearing to become progressively infinite in its number of segments, because the “top dead center” of this electrical engine keeps shifting away from its fixed position of measuring angular motion giving the illusion of an ever-expanding breadth of cycle. A year becomes a second. If a year's worth of energy could become compressed into a second's duration, how would this impact its Joule?
+
+The artifact of resonance derived from a capacitor ring is its ever changing energy-state. Resonance is masquerading, here, as energy.
+
+Harmonics over time bridges the gap between one energy state and its change to any other without recourse to any input or output necessarily affecting the outcome to any great degree.
+
+Growth or decay of resonance is the consequence of harmonically bridged, capacitive rings. Energy is its after-effect.
+
+A change in energy – without a substantial input or output affecting it – is a side-effect to which we overreact.
+
+Since I'm not an electron, I can't interview the little guys to ask them what's going on. Instead, I'm willing to hedge the benefit of the contrary to doubt and look for ways to explain this phenomenon rather than explain it away just as readily.
+
+Why? Because the latter option is way, too easy!
