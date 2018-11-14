@@ -1,4 +1,4 @@
-Gene poses an excellent insight which begs a thoughtful response. Yes, I don't build anything until I'm certain I already know what I'm getting myself into. Surges of electricity kill. I've been electrocuted before and don't want to do it again. No, I don't know everything, but am willing to question the established line of reasoning regarding energy: Is it infinite or is it finite per unit time?
+https://www.facebook.com/gene.lmaoreaux[Gene] poses an excellent insight which begs a thoughtful response. Yes, I don't build anything until I'm certain I already know what I'm getting myself into. Surges of electricity kill. I've been electrocuted before and don't want to do it again. No, I don't know everything, but am willing to question the established line of reasoning regarding energy: Is it infinite or is it finite per unit time?
 
 The engineers of Micro Cap simulator may have decided that it is not safe to allow an infinite summation of series capacitance by suppressing the following iteration from continuing, recklessly, without limit .... ?
 
@@ -8,6 +8,7 @@ For an indefinitely lengthy calculation of the above summation may lead the simu
 
 The above summation implies an ever-diminishing Ctotal shrinking from an attempt made by the simulator to manifest a capacitant ring whose summation of series capacitance is without limit …
 
+image::https://ia601503.us.archive.org/4/items/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetype.jpg[Bewley's Archetype]
 
 Rather than limit this calculation to a simple summation of four inverse capacitances …
 
