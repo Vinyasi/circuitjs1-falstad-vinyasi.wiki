@@ -4,7 +4,7 @@ The engineers of http://www.spectrum-soft.com/index.shtm[Micro Cap] simulator ma
 
 C{total} = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4 + … ∞
 
-For an indefinitely lengthy calculation of the above summation may lead the simulator to the further conclusion that an infinite electrostatic saturation will occur – over time – to neighboring components, such as: transformer coils of 99% coupling coefficience? Which would lead the simulator down the Rabbit Hole of https://www.facebook.com/mx6maximus[suggesting to us] an infinite reduction of resistance to these neighboring components? Allowing for an equivalent presumption of super-conduction at room temperature? And all due to the engineers of http://www.linear.com/ltspice[LTSpice] and http://falstad.com/circuit/[Paul Falstad's] electronic simulators failing to “pull the plug?”
+For an indefinitely lengthy calculation of the above summation may lead the simulator to the further conclusion that an infinite electrostatic saturation will occur – over time – to neighboring components, such as: transformer coils of large mutual, or self, inductance, or both? Which would lead the simulator down the Rabbit Hole of https://www.facebook.com/mx6maximus[suggesting to us] an infinite reduction of resistance to these neighboring components? Allowing for an equivalent presumption of super-conduction at room temperature? And all due to the engineers of http://www.linear.com/ltspice[LTSpice] and http://falstad.com/circuit/[Paul Falstad's] electronic simulators failing to “pull the plug?”
 
 The above summation implies an ever-diminishing C{total} shrinking from an attempt made by the simulator to manifest a capacitant ring whose summation of series capacitance is without limit …
 
@@ -22,7 +22,7 @@ Harmonics imposes resonance upon an ever increasing number of finitely available
 
 In other words, there are several factors at work -here- contributing to the outcome, all due to a ring arrangement of capacitors appearing to become progressively infinite in its number of segments, because the “top dead center” of this electrical engine keeps shifting away from its fixed position of measuring angular motion giving the illusion of an ever-expanding breadth of cycle. A year becomes a second. If a year's worth of energy could become compressed into a second's duration, how would this impact its Joule?
 
-image::https://raw.githubusercontent.com/Vinyasi/circuitjs1-falstad-vinyasi/master/BewleysArchetype.jpg[Bewley's Archetype]
+image::https://ia801503.us.archive.org/4/items/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetype.jpg[Bewley's Archetype]
 
 The horizontal caps – at the top and bottom of this cap-ring – assist the surge process in its fledgling moments when it is so tender and vulnerable to becoming snuffed out. They can be removed once you've reached whatever level of surge is your target/goal. {Compare this to Eric Dollard's https://youtu.be/6BnCUBKgnnc?t=16m25s[LMD analog computer] in Longitudinal Magneto-Dielectric mode}. The vertical caps – on the left and right sides of this cap-ring – store the built-up energy so that there is something to bank on, aka: draw from, to sustain the surge leveled out over time. Thus, I find it useful to use the right-most capacitor as part of an oscillating, drainage-oriented subcircuit once I've reached my target pursuant to my prior phase of surging upwards to whatever level of energy I desire to achieve.
 
