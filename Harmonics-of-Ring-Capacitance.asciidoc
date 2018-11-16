@@ -1,5 +1,9 @@
 Quote...
 
+http://www.energeticforum.com/eric-dollard-official-forum/14527-erics-letters-ive-received-post309606.html#post309606[I sent Eric a letter] in which I attempted to make a mild allusion to his Four Quadrant Theory of Electricity by pointing out how similar is my four definitions of division by zero. Then I felt inspired, after sealing the envelope, to add additional material to the outside of the envelope. Thinking that in poor taste, I cut out the doodles and reinserted them into a new envelope. See scans below. Thanks, Eric.
+
+Quote...
+
 https://www.facebook.com/groups/radiantenergy/permalink/1879055455475330/[Gene Lmao-reaux] You planning to actually build one context to see how the sims compare to reality? I knew a guy, went by the name silverhealtheu, all he did was push simulation after simulation and they all showed some sort of gain, but the guy Never built any of the circuits he simulated, expected others to build for him... I did build a few of his circuits before I got tired of his neverending ideas that had no method of calcination applied to them, in effect I did the benchwork on several of his sims to prove them non-functional. I no longer am willing to do that as it wastes my time.
 
 Response...
@@ -26,7 +30,7 @@ Each ordered harmonic of dielectric lines of force reduces the resistance of nea
 
 These dielectrical harmonics impose resonance upon an ever increasing number of finitely available capacitor elements (within a ring) by over-extending their reach beyond that of the fixed number of capacitors available through the artistry of repetitive reuse per harmonic cycle.
 
-In other words, there are several factors at work -here- contributing to the outcome, all due to a ring arrangement of capacitors appearing to become progressively infinite in its number of segments, because the “top dead center” of this electrical engine keeps shifting away from its fixed position of measuring angular motion giving the illusion of an ever-expanding breadth of cycle. A year becomes a second. If a year's worth of energy could become compressed into a second's duration, how would this impact its Joule?
+In other words, there are several factors at work -here- contributing to the outcome, all due to a ring arrangement of capacitors appearing to become progressively infinite in its number of segments, because the “top dead center” of this electrical engine keeps shifting away from its fixed position of measuring angular motion giving the illusion of an ever-expanding breadth of cycle. A year becomes a second. If a year's worth of energy could become compressed into a second's duration, how would this impact its Joule? {I have to thank http://www.energeticforum.com/members/2-aaron/[Aaron Murakami] for that last thought. Thanks, Aaron!}
 
 image::https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetype.jpg[Bewley's Archetype]
 
@@ -56,7 +60,7 @@ http://is.gd/sightunseen[http://is.gd/sightunseen]
 
 http://is.gd/ericletter18oct2013[http://is.gd/ericletter18oct2013]
 
-Here are some diagrams scribbled on the outside of a letter I sent to Eric half a year ago on March 30th, 2018. His response ignored these questions answering, instead, another question inside the letter ...
+Here are some diagrams (attached from the previous post on http://www.energeticforum.com/eric-dollard-official-forum/14527-erics-letters-ive-received-post309606.html#post309606[this thread] at http://energeticforum.com/[EnergeticForum]) scribbled on the outside of a letter I sent to Eric half a year ago on March 30th, 2018. His response ignored these questions answering, instead, another question inside the letter on http://www.energeticforum.com/attachments/eric-dollard-official-forum/20676d1523882569-erics-letters-ive-received-four-quadrant-theory-division-zero-pdf[Math theory]. I've also included a few links to videos which are the steps to derive this archetype from http://is.gd/bewleybook[Bewley's text].
 
 https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/DielectricLinesOfForce.jpg[Dielectric Lines of Force, scan of an image scribbled onto the outside of an envelope mailed to Eric Dollard]
 
