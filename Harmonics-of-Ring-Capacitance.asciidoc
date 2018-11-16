@@ -1,7 +1,9 @@
 Quote...
+
 https://www.facebook.com/groups/radiantenergy/permalink/1879055455475330/[Gene Lmao-reaux] You planning to actually build one context to see how the sims compare to reality? I knew a guy, went by the name silverhealtheu, all he did was push simulation after simulation and they all showed some sort of gain, but the guy Never built any of the circuits he simulated, expected others to build for him... I did build a few of his circuits before I got tired of his neverending ideas that had no method of calcination applied to them, in effect I did the benchwork on several of his sims to prove them non-functional. I no longer am willing to do that as it wastes my time.
 
 Response...
+
 https://www.facebook.com/gene.lmaoreaux[Gene] poses an excellent insight which begs a thoughtful response. Yes, I don't build anything until I'm certain I already know what I'm getting myself into. Surges of electricity kill. I've been electrocuted before and don't want to do it again. No, I don't know everything, but am willing to question the established line of reasoning regarding energy: Is its quantity user-definable over any span of time?
 
 The engineers of http://www.spectrum-soft.com/index.shtm[Micro Cap] simulator may have decided that it is not safe to allow an infinite summation of series capacitance by suppressing the following iteration from continuing, recklessly, without limit .... ?
