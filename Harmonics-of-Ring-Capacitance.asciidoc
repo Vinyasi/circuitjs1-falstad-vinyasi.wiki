@@ -16,15 +16,15 @@ C{total} = 1 ÷ C1 + 1 ÷ C2 + 1 ÷ C3 + 1 ÷ C4
 
 Is this a simulator error of judgement or an error of our theory or both or not an error at all?
 
-Each order of harmonics reduces the resistance of nearby wire as it summates within a ring of capacitance. Each order of harmonics exceeds its prior scope of how many capacitors, in a finite ring, does each harmonic span across? As the harmonic order extends its reach across greater and greater distances per growth of resonance, more and more capacitors are subsumed since a capacitor ring has an infinite potential for resonance. Although energy is finite at each moment in time, and finite within each capacitor in time, energy over time is another matter since the resistance of nearby transformer coils keeps decreasing and resonance of a capacitor ring keeps increasing as ever increasing orders of harmonics extend their reach across a finite, reusable number of ring segments. {Each capacitor, in a ring, is one segment of that ring.}
+Each ordered harmonic of dielectric lines of force reduces the resistance of nearby wire as it summates within a ring of capacitance. Each of these harmonic orders exceeds its prior scope of how many capacitors, in a finite ring, does each harmonic span across? As the harmonic order extends its reach across greater and greater distances per growth of resonance, more and more capacitors are subsumed since a capacitor ring has an infinite potential for resonance. Although energy is finite at each moment in time, and finite within each capacitor in time, energy over time is another matter since the resistance of nearby transformer coils keeps decreasing and resonance of a capacitor ring keeps increasing as ever increasing orders of harmonics extend their reach across a finite, reusable number of ring segments. {Each capacitor, in a ring, is one segment of that ring.}
 
-Harmonics imposes resonance upon an ever increasing number of finitely available capacitor elements (within a ring) by over-extending its reach beyond that of the fixed number of capacitors available through the artistry of repetitive reuse per harmonic cycle.
+These dielectrical harmonics impose resonance upon an ever increasing number of finitely available capacitor elements (within a ring) by over-extending their reach beyond that of the fixed number of capacitors available through the artistry of repetitive reuse per harmonic cycle.
 
 In other words, there are several factors at work -here- contributing to the outcome, all due to a ring arrangement of capacitors appearing to become progressively infinite in its number of segments, because the “top dead center” of this electrical engine keeps shifting away from its fixed position of measuring angular motion giving the illusion of an ever-expanding breadth of cycle. A year becomes a second. If a year's worth of energy could become compressed into a second's duration, how would this impact its Joule?
 
-image::https://ia801503.us.archive.org/4/items/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetype.jpg[Bewley's Archetype]
+image::https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetype.jpg[Bewley's Archetype]
 
-The horizontal caps – at the top and bottom of this cap-ring – assist the surge process in its fledgling moments when it is so tender and vulnerable to becoming snuffed out. They can be removed once you've reached whatever level of surge is your target/goal. {Compare this to Eric Dollard's https://youtu.be/6BnCUBKgnnc?t=16m25s[LMD analog computer] in Longitudinal Magneto-Dielectric mode}. The vertical caps – on the left and right sides of this cap-ring – store the built-up energy so that there is something to bank on, aka: draw from, to sustain the surge leveled out over time. Thus, I find it useful to use the right-most capacitor as part of an oscillating, drainage-oriented subcircuit once I've reached my target pursuant to my prior phase of surging upwards to whatever level of energy I desire to achieve.
+The horizontal caps – at the top and bottom of this cap-ring – assist the surge process in its fledgling moments when it is so tender and vulnerable to becoming snuffed out. They can be removed once you've reached whatever level of surge is your target/goal. {Compare this to Eric Dollard's https://youtu.be/6BnCUBKgnnc?t=16m25s[LMD analog computer] in Longitudinal Magneto-Dielectric mode.} The vertical caps – on the left and right sides of this cap-ring – store the built-up energy so that there is something to bank on, aka: draw from, to sustain the surge leveled out over time. Thus, I find it useful to use the right-most capacitor as part of an oscillating, drainage-oriented subcircuit once I've reached my target pursuant to my prior phase of surging upwards to whatever level of energy I desire to achieve.
 
 The artifact of resonance derived from a capacitor ring is its ever changing energy-state. The consequence of resonance is masquerading as the synthesis or decomposition of energy derived from two potentials: magnetism (magnetic field) and the dielectric (electric field; electrostatics), plus time.
 
@@ -49,3 +49,15 @@ http://is.gd/bewcore[http://is.gd/bewcore]
 http://is.gd/sightunseen[http://is.gd/sightunseen]
 
 http://is.gd/ericletter18oct2013[http://is.gd/ericletter18oct2013]
+
+Here are some diagrams scribbled on the outside of a letter I sent to Eric half a year ago on March 30th, 2018. His response ignored these questions answering, instead, another question inside the letter ...
+
+https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/DielectricLinesOfForce.jpg[Dielectric Lines of Force]
+
+https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/ElectrostaticHarmonics.jpg[Electrostatic Harmonics]
+
+https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/TheDerivationOfBewleysArchetype.jpg[The Derivation of Bewley's Archetype]
+
+https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/BewleysProto-archetype.jpg[Bewley's Proto- Archetype]
+
+https://archive.org/download/TravelingWavesOnTransmissionSystemsBewley/BewleysArchetypeOriginal.jpg[Bewley's Archetype, original]
