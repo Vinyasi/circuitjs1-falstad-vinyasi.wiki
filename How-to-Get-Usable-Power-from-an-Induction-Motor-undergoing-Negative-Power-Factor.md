@@ -1,6 +1,6 @@
 > Is it correct to say that you are presenting theoretical material and have not yet built a physical "proof of concept" device which provides electrical power without any major input power provided by the user?
 
-No build; no money; and no technical building expertise; just a simulation.
+No build; no money; and no technical building expertise; just a [simulation](http://vinyasi.info/energy/beat-frequency.zip).
 
 ![Ideal Wiring Diagram for an EV](http://vinyasi.info/energy/ideal-ev_schematic.jpg)
 
