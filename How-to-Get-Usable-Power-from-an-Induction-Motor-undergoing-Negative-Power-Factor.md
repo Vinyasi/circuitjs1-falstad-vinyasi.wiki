@@ -2,7 +2,7 @@
 
 No build; no money; and no technical building expertise; just a simulation.
 
-![](https://www.diyelectriccar.com/forums/attachment.php?attachmentid=113453&d=1562706143)
+![Ideal Wiring Diagram for an EV](http://vinyasi.info/energy/ideal-ev_schematic.jpg)
 
 But I'll qualify that.
 
