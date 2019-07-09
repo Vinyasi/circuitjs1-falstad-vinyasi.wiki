@@ -245,3 +245,9 @@ https://forum.allaboutcircuits.com/threads/may-oscillations-approximate-infinite
 shortened URL...
 
 https://is.gd/qD4Oq9
+
+**************************************
+
+My motor design is a derivation of Joseph Newman's...
+
+https://www.imdb.com/review/rw4009229/?ref_=tt_urv
