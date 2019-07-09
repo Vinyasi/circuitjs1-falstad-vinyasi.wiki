@@ -1,4 +1,4 @@
-[QUOTE]Is it correct to say that you are presenting theoretical material and have not yet built a physical "proof of concept" device which provides electrical power without any major input power provided by the user?[/QUOTE]
+> Is it correct to say that you are presenting theoretical material and have not yet built a physical "proof of concept" device which provides electrical power without any major input power provided by the user?
 
 No build; no money; and no technical building expertise; just a simulation.
 But I'll qualify that.
@@ -33,7 +33,7 @@ And if this negative power factor can be produced more efficiently than do opamp
 
 video and audio files...
 
-[url=https://vimeo.com/vinyasi/pitchgen]Pitch Deck[/url]
+[url]https://vimeo.com/vinyasi/pitchgen[/url]
 
 alternate URL...
 [url=http://vimeo.com/vinyasi/pitchdeck]Downsizing Renewables -- Pitch Deck on Vimeo[/url]
