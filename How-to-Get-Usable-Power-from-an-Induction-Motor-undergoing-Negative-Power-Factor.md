@@ -164,6 +164,14 @@ shortened URL...
 
 http://is.gd/ouepub
 
+Archived...
+
+https://web.archive.org/web/20190709232611/http://vinyasi.info/patent/Extending%20the%20Range%20of%20Electric%20Vehicles%20by%20Maximizing%20their%20Amp-Hours.epub
+
+shortened URL...
+
+http://is.gd/ouarchive
+
 Or, as a MOBI...
 
 http://vinyasi.info/patent/Extending%20the%20Range%20of%20Electric%20Vehicles%20by%20Maximizing%20their%20Amp-Hours.mobi
