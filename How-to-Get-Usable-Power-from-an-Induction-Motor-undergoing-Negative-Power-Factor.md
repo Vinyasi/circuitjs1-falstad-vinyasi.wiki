@@ -35,15 +35,18 @@ video and audio files...
 
 https://vimeo.com/vinyasi/pitchgen
 
-alternate URL...
-[url=http://vimeo.com/vinyasi/pitchdeck]Downsizing Renewables -- Pitch Deck on Vimeo
+Downsizing Renewables -- Pitch Deck on Vimeo
+
+http://vimeo.com/vinyasi/pitchdeck
 
 http://vinyasi.info/energy/shorted-transforming-generator.mp3
 
-from...
-[url=http://emediapress.com/jimmurray/tgen/]Fundamentals of the Transforming Generator by Jim Murray
+Fundamentals of the Transforming Generator by Jim Murray...
+
+http://emediapress.com/jimmurray/tgen/
 
 cancellation of magnetic fields is corrected by rewiring the coils...
+
 https://i.stack.imgur.com/WzGHp.jpg
 
 http://vinyasi.info/energy/standing-wave.mp4
@@ -55,12 +58,15 @@ http://vinyasi.info/energy/2019-06-30_20-39-48.mp3
 https://vimeo.com/vinyasi/pleaseask
 
 Beat Frequency to Solve Rotation Challenges of a Motor Operating at a Negative Power Factor...
+
 https://vimeo.com/vinyasi/beatfrequency
 
 Solving Drive-Shaft Rotation Challenges...
+
 https://play.google.com/books/reader?id=uBYnJAAAAEAJ&pg=GBS.PA101
 
 shortened URL...
+
 https://is.gd/beatfrequency
 
 ************************************
@@ -74,67 +80,85 @@ http://amazon.com/author/vinyasi
 http://payhip.com/vinyasi
 
 payhip sample...
+
 https://web.archive.org/web/20190709000420/https://pe56d.s3.amazonaws.com/o_1dfa0jgfc198g1kan1n7l1md61fmi15.pdf?AWSAccessKeyId=AKIAIP3NFJ5OR5FTFOQQ&Signature=rIHSSs2mSNciebpZLnroRSI6yUo%3D&Expires=1562716971&response-content-disposition=inline;filename=%22preview.pdf%22&response-content-type=application/pdf
 
 shortcut URL...
+
 http://is.gd/archivedsample
 
 http://leanpub.com/exev
 
 leanpub sample...
+
 http://samples.leanpub.com/exev-sample.pdf
 
 shortcut URL...
+
 http://is.gd/leanpubsample
 
 ************************************
 
 read on Google Play Books...
+
 https://play.google.com/books/reader?id=uBYnJAAAAEAJ
 
 shortened URL...
+
 http://is.gd/gpbookv9
 
 download epub...
+
 https://books.google.com/books/download/Extending_the_Range_of_Electric_Vehicles?id=uBYnJAAAAEAJ&output=uploaded_content&source=gbs_api&authuser=0
 
 shortened URL...
+
 http://is.gd/gpbookepubv9
 
 ************************************
 
 read....
+
 https://play.google.com/books/reader?id=dP0TJAAAAEAJ&pg=GBS.PA1
 
 shortened URL...
+
 http://is.gd/theorygplay
 
 download epub...
+
 https://books.google.com/books/download/A_Theoretical_Explanation_of_How_Free_En?id=dP0TJAAAAEAJ&output=uploaded_content&source=gbs_api&authuser=0
 
 shortened URL...
+
 http://is.gd/theorygdown
 
 ************************************
 
 read on Scribd...
+
 https://www.scribd.com/document/414619681/Extending-the-Range-of-Electric-Vehicles-by-Maximizing-Their-Amp-Hours
 
 shortened URL...
+
 https://is.gd/ouscribd
 
 read on Scribd...
+
 https://www.scribd.com/document/414620928/A-Theoretical-Explanation-of-How-Free-Energy-Operates-in-Our-Universe
 
 shortened URL...
+
 https://is.gd/gkQfVw
 
 *************************************
 
 Or, try these alternate locations...
+
 http://vinyasi.info/patent/Extending%20the%20Range%20of%20Electric%20Vehicles%20by%20Maximizing%20their%20Amp-Hours.epub
 
 shortened URL...
+
 http://is.gd/ouepub
 
 Or, as a MOBI...
@@ -142,6 +166,7 @@ Or, as a MOBI...
 http://vinyasi.info/patent/Extending%20the%20Range%20of%20Electric%20Vehicles%20by%20Maximizing%20their%20Amp-Hours.mobi
 
 shortened URL...
+
 http://is.gd/oumobi
 
 Or, as a PDF...
@@ -149,6 +174,7 @@ Or, as a PDF...
 http://vinyasi.info/patent/Extending%20the%20Range%20of%20Electric%20Vehicles%20by%20Maximizing%20their%20Amp-Hours.pdf
 
 shortened URL...
+
 http://is.gd/ouebook
 
 And its companion text on theory...
@@ -156,6 +182,7 @@ And its companion text on theory...
 http://vinyasi.info/patent/A%20Theoretical%20Explanation%20of%20How%20Free%20Energy%20Operates%20in%20our%20Universe.epub
 
 shortened URL...
+
 http://is.gd/outheory
 
 Or, as a MOBI...
@@ -163,6 +190,7 @@ Or, as a MOBI...
 http://vinyasi.info/patent/A%20Theoretical%20Explanation%20of%20How%20Free%20Energy%20Operates%20in%20our%20Universe.mobi
 
 shortened URL...
+
 http://is.gd/outheorymobi
 
 Or, as a PDF...
@@ -170,6 +198,7 @@ Or, as a PDF...
 http://vinyasi.info/patent/A%20Theoretical%20Explanation%20of%20How%20Free%20Energy%20Operates%20in%20our%20Universe.pdf
 
 shortened URL...
+
 http://is.gd/outheorypdf
 
 ************************************
@@ -181,6 +210,7 @@ In that question is the shortened version of my device in that I give everything
 https://electronics.stackexchange.com/q/445771/151041
 
 shortened URL...
+
 https://is.gd/dWuw13
 
 ************************************
@@ -190,6 +220,7 @@ I saved that question onto my website in case it gets deleted (again)...
 http://q.vinyasi.info/May%20oscillations%20approximate%20infinite%20Quality%20factor%20%20-%20Electrical%20Engineering%20Stack%20Exchange.htm
 
 shortened URL...
+
 https://is.gd/VhyhZx
 
 ************************************
@@ -199,12 +230,15 @@ And archived an earlier version of this new rewrite (the saved version on my web
 https://web.archive.org/web/20190629180951/https://electronics.stackexchange.com/questions/445771/may-oscillations-approximate-infinite-quality-factor
 
 shortened URL...
+
 https://is.gd/t2lyho
 
 ************************************
 
 Well, someone at AllAboutCircuits helped me to better appreciate a more likely answer...
+
 https://forum.allaboutcircuits.com/threads/may-oscillations-approximate-infinite-quality-factor.161115/
 
 shortened URL...
+
 https://is.gd/qD4Oq9
