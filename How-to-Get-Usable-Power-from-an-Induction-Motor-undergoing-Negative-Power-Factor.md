@@ -1,6 +1,9 @@
 > Is it correct to say that you are presenting theoretical material and have not yet built a physical "proof of concept" device which provides electrical power without any major input power provided by the user?
 
 No build; no money; and no technical building expertise; just a simulation.
+
+![](https://www.diyelectriccar.com/forums/attachment.php?attachmentid=113453&d=1562706143)
+
 But I'll qualify that.
 
 Simply answered would be Yes: "without any major input power provided by the user".
