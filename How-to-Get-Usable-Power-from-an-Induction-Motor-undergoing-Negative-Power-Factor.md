@@ -36,6 +36,10 @@ And if this negative power factor can be produced more efficiently than do opamp
 
 video and audio files...
 
+synopsis...
+
+http://vinyasi.info/patent/synopsis.pdf
+
 https://vimeo.com/vinyasi/pitchgen
 
 Downsizing Renewables -- Pitch Deck on Vimeo
@@ -66,11 +70,23 @@ https://vimeo.com/vinyasi/beatfrequency
 
 Solving Drive-Shaft Rotation Challenges...
 
-https://play.google.com/books/reader?id=uBYnJAAAAEAJ&pg=GBS.PA101
+https://play.google.com/books/reader?id=jrQ5JAAAAEAJ&pg=GBS.PA103
 
 shortened URL...
 
 https://is.gd/beatfrequency
+
+Heaviside solution to the Ferranti effect...
+
+http://vinyasi.info/energy/ferranti-effect-corrected-by-heaviside-with-schematic-insert.jpg
+
+shortened URL...
+
+https://is.gd/heavisideferranti
+
+Micro-Cap simulation file for Heaviside-Ferranti circuit...
+
+http://vinyasi.info/energy/heaviside-correction.cir
 
 ************************************
 
@@ -84,11 +100,11 @@ http://payhip.com/vinyasi
 
 payhip sample...
 
-https://web.archive.org/web/20190709000420/https://pe56d.s3.amazonaws.com/o_1dfa0jgfc198g1kan1n7l1md61fmi15.pdf?AWSAccessKeyId=AKIAIP3NFJ5OR5FTFOQQ&Signature=rIHSSs2mSNciebpZLnroRSI6yUo%3D&Expires=1562716971&response-content-disposition=inline;filename=%22preview.pdf%22&response-content-type=application/pdf
+https://web.archive.org/web/20190718043404/https://pe56d.s3.amazonaws.com/o_1dg1ljpja10cr1t5e11vu195v32m15.pdf?AWSAccessKeyId=AKIAIP3NFJ5OR5FTFOQQ&Signature=%2BOMY01s0lUG0ZfSAidkbttoeEoI%3D&Expires=1563510796&response-content-disposition=inline;filename=%22preview.pdf%22&response-content-type=application/pdf
 
 shortcut URL...
 
-http://is.gd/archivedsample
+http://is.gd/archivedsample2
 
 http://leanpub.com/exev
 
@@ -104,19 +120,19 @@ http://is.gd/leanpubsample
 
 read on Google Play Books...
 
-https://play.google.com/books/reader?id=uBYnJAAAAEAJ
+https://play.google.com/books/reader?id=jrQ5JAAAAEAJ&pg=GBS.PA1
 
 shortened URL...
 
-http://is.gd/gpbookv9
+http://is.gd/gpbookv10
 
 download epub...
 
-https://books.google.com/books/download/Extending_the_Range_of_Electric_Vehicles?id=uBYnJAAAAEAJ&output=uploaded_content&source=gbs_api&authuser=0
+https://books.google.com/books/download/Extending_the_Range_of_Electric_Vehicles?id=jrQ5JAAAAEAJ&output=uploaded_content&source=gbs_api&authuser=0
 
 shortened URL...
 
-http://is.gd/gpbookepubv9
+http://is.gd/gpbookepubv10
 
 ************************************
 
