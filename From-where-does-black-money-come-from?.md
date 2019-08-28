@@ -66,7 +66,7 @@ Capacitive Reactance = 1 ÷ (2π × Frequency × Negative Resistance × Inductan
 
 Inductive Reactance = 2π × Frequency × Positive Resistance × Inductance
 
-Do you see any variables of voltage or current anywhere within these formulae? No. Why? Perhaps due to the Law of the Conservation of the _Manifestation_ of Electrical Energy does not apply to the _pre-manifestation_ of electricity. Different laws pertain to different phenomena.
+Do you see any variables for voltage or current anywhere within these formulae? No. Why? Perhaps due to the Law of the Conservation of the _Manifestation_ of Electrical Energy does not apply to the _pre-manifestation_ of electricity. Different laws pertain to different phenomena.
 
 You see...
 
