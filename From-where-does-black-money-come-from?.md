@@ -1,7 +1,3 @@
-<script type="text/javascript"
-   src="http://cdn.mathjax.org/mathjax/latest/MathJax.js">
-</script>
-
 {[deleted by Quora moderation](https://www.quora.com/From-where-does-black-money-come-from/answer/Vin-Yasi)}
 
 I like the answer Kishor Shah gives, “However, in India it is running in parallel as economic activity i.e. tramsection” [transaction?] [initiates with black money and end with generation also.” And I’m going to use it to serve as my segue into my answer.
@@ -66,7 +62,7 @@ Continuing with this discussion…
 
 These latter Laws are the Reactance Formulas of Capacitive and Inductive Reactances...
 
-$$Reactance_{Capacitive}=\frac{1}{2\pi\times{Frequency}\times{Negative Resistance}\times{Capacitance}}$$
+Capacitive Reactance = 1 ÷ (2π × Frequency × Negative Resistance × Inductance)
 
-$$Reactance_{Inductive}={2\pi\times{Frequency}\times{Positive Resistance}\times{Inductance}}$$
+Inductive Reactance = 2π × Frequency × Negative Resistance × Inductance
 
