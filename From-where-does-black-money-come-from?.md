@@ -64,5 +64,26 @@ These latter Laws are the Reactance Formulas of Capacitive and Inductive Reactan
 
 Capacitive Reactance = 1 ÷ (2π × Frequency × Negative Resistance × Inductance)
 
-Inductive Reactance = 2π × Frequency × Negative Resistance × Inductance
+Inductive Reactance = 2π × Frequency × Positive Resistance × Inductance
 
+Do you see any variables of voltage or current anywhere within these formulae? No. Why? Perhaps due to the Law of the Conservation of the _Manifestation_ of Electrical Energy does not apply to the _pre-manifestation_ of electricity. Different laws pertain to different phenomena.
+
+You see...
+
+The Law of the Conservation of Energy does not apply towards everything under the Sun.
+
+And I can translate reactance back into electricity either through a resistor or a spark gap. The value of this translation is confined to the domain of a resistor. Yet, a spark gap will broadcast this translation to neighboring components such as the accountant at the head, corporate office if I place a spark gap adjacent to that location. And I do this on the right side of my circuit schematic, above. Thus, the accountant at the corporate office is analogous to the **Plunger Coil** in my circuit. And this **Plunger Coil** drives a diaphragm vibrating a vessel of fluid serving as the reception of energy within a hydraulic transmission of a purported conversion of a conventional automobile into an electric one by Nikola Tesla back in 1897 ([according to Arthur Mathews](https://www.nuenergy.org/arthur-mathews-about-tesla/), his assistant). Although this hydraulic arrangement of Tesla's transmission for his car was not spelled out to the degree which I am about to describe, I believe mine is a fair assessment considering the fact that I make use of two of Tesla's patents: his [valvular conduit](https://duckduckgo.com/?q=Tesla+valve+valvular+conduit&t=ffsb&ia=videos) – a series of one-way valves, yet is solid-state; and his [bladeless turbine](https://duckduckgo.com/?q=Tesla's+bladeless+turbine&t=ffsb&ia=web) depicted, rather crudely – perhaps, in the following image...
+
+![hydraulic transmission of Tesla's 1897 EV conversion](http://vinyasi.info/energy/hydraulic-transmission.jpg)
+
+All of this manifests more energy than what was drawn from the voltage source of a battery or a solar panel or whatnot to empower the sine wave generator to replicate Tesla's use of 12 radio tubes in his 1931 version of this story. He “tuned into” specific frequency/s freely available in the atmosphere at a voltage level comparable to what my circuit is designed to operate at: a lower boundary of around 1µV (that's shorthand for one micro volt equal to one part per millionth of one volt). The withdrawal of current, from this voltage source, is even less – in the range of either nano or pico amperes. A nano is scientific notation (shorthand) for signifying one part per billion while a pico designates one part per trillion. So, you see, overunity (more energy out than in; ergo, getting more from less) IS possible.
+
+Thus, ends my analogy of why I attempted to answer your question in the first place. I wanted to use money to illustrate how energy occurs. And I wanted to focus on the so-called “black arts” of “free energy” without being misunderstood as so often happens with this discussion.
+
+It's no mistake that the term of “outlaw” is used for the bad guys – especially in old movies of the Western genre. These outlaws are usually highly creative individuals who are largely self-sufficiently self-reliant. They think on their feet – just like the good guys do who are chasing after them. In other words, they're problem solvers. But so are the heroes! Which are which? Who's the bad guys and who are the good guys?
+
+If we all benefit from the shenanigans of the so-called bad guys, than who's to blame? This is the outcome of the Robin Hood character: a man of action stealing from the rich and giving back to the poor to set things right. Yet, the inexplicable Law of Karma, not unlike Newton's Third Law of: “For every action there is an equal and opposite reaction” dictates that “Those that kill by the sword shall die by the sword” as the Bible explains. So, stealing isn't what it's cracked up to be (if we were to take the Robin Hood legend too seriously).
+
+Yet, who is at any loss if everyone gets richer in quality of life despite the worthless value of each dollar which free energy entails as its consequence? This is the function which my transformer analogy performed earlier in this answer: that the value of each dollar increases, yet we don't spend so many dollars per unit of time. Ergo, we buy more with each dollar spent, but less often do we buy anything.
+
+Can you imagine purchasing the entire world of goods and services and, then, sitting back and relaxing for the rest of your life with plenty to spare for everyone else? Ahhhhh.... Now, that's progress!
