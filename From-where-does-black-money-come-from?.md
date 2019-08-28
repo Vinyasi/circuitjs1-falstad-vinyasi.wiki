@@ -1,3 +1,26 @@
+{% if page.mathjax %}
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      processEscapes: true
+    }
+  });
+</script>
+<script
+  type="text/javascript"
+  charset="utf-8"
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"
+>
+</script>
+<script
+  type="text/javascript"
+  charset="utf-8"
+  src="https://vincenttam.github.io/javascripts/MathJaxLocal.js"
+>
+</script>
+{% endif %}
+
 {[deleted by Quora moderation](https://www.quora.com/From-where-does-black-money-come-from/answer/Vin-Yasi)}
 
 I like the answer Kishor Shah gives, “However, in India it is running in parallel as economic activity i.e. tramsection” [transaction?] [initiates with black money and end with generation also.” And I’m going to use it to serve as my segue into my answer.
