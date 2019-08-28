@@ -62,3 +62,7 @@ Continuing with this discussion…
 
 These latter Laws are the Reactance Formulas of Capacitive and Inductive Reactances...
 
+$$Reactance_{Capacitive}=\frac{1}{2\pi\times{Frequency}\times{Negative Resistance}\times{Capacitance}}$$
+
+$$Reactance_{Inductive}={2\pi\times{Frequency}\times{Positive Resistance}\times{Inductance}}$$
+
