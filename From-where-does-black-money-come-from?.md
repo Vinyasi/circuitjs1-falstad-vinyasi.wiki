@@ -1,4 +1,5 @@
-{deleted by Quora moderation}
+{[deleted by Quora moderation](https://www.quora.com/From-where-does-black-money-come-from/answer/Vin-Yasi)}
+
 I like the answer Kishor Shah gives, “However, in India it is running in parallel as economic activity i.e. tramsection” [transaction?] [initiates with black money and end with generation also.” And I’m going to use it to serve as my segue into my answer.
 And I like the answer which Himansh Dhomse gives, “There are many ways but none of them are advisable.” So, I’m going to blend both of these viewpoints into my answer.
 Actually, the view of Himansh was already inside my answer when I crafted it this morning before I read your question, but I think it’s appropriate to apply it here.
