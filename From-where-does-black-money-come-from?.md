@@ -10,7 +10,7 @@ Black implies an underground economy, as in: the “black market”; for instanc
 
 Well…
 
-We can do the same thing inside of a so-called “free energy” circuit. It can manufacture its currency (the similarity to electrical “current” is intentional) from an initial allotment of voltage along with a minuscule current at a moderate frequency of stimulation, ie. voltage sine waves alternating their polarity at around 175k Hz. That’s 175,000 cycles per second – right in between the lower frequency of 160k Hz and the upper boundary of 190k Hz designated by the FCC for [non-licensed experimental radio broadcasting](https://en.wikipedia.org/wiki/LowFER) (LowFER). This is important to consider since any explosive amplification of energy in a circuit could very well produce radio interference in its immediate surroundings if precautions are not taken to reduce this influence from adversely affecting anyone.
+We can do the same thing inside of a so-called “free energy” circuit. It can manufacture its currency (the similarity to electrical “current” is intentional) from an initial allotment of voltage[1] along with a minuscule current at a moderate frequency of stimulation, ie. voltage sine waves alternating their polarity at around 175k Hz. That’s 175,000 cycles per second – right in between the lower frequency of 160k Hz and the upper boundary of 190k Hz designated by the FCC for [non-licensed experimental radio broadcasting](https://en.wikipedia.org/wiki/LowFER) (LowFER). This is important to consider since any explosive amplification of energy in a circuit could very well produce radio interference in its immediate surroundings if precautions are not taken to reduce this influence from adversely affecting anyone.
 
 So, for the purposes of my analogy, what does electrical current and electrical voltage represent in a normal economy?
 Voltage represents the value of a monetary unit in the form of its purchasing power, “How much can a dollar buy?” Inflation has a say-so in modifying our purchasing power whenever too many dollars are floating around in circulation making it impossible for a dollar to buy the same amount of goods or services.
@@ -87,3 +87,6 @@ If we all benefit from the shenanigans of the so-called bad guys, than who's to 
 Yet, who is at any loss if everyone gets richer in quality of life despite the worthless value of each dollar which free energy entails as its consequence? This is the function which my transformer analogy performed earlier in this answer: that the value of each dollar increases, yet we don't spend so many dollars per unit of time. Ergo, we buy more with each dollar spent, but less often do we buy anything.
 
 Can you imagine purchasing the entire world of goods and services and, then, sitting back and relaxing for the rest of your life with plenty to spare for everyone else? Ahhhhh.... Now, that's progress!
+
+References...
+[1] [http://is.gd/oufree](http://is.gd/oufree)
